@@ -42,13 +42,13 @@ import Auth from './pages/Auth/Auth';
 import Dashboard from './pages/Dashboard/Dashboard';
 
 import MyQuestions
-  from './pages/Myquestions/MyQuestions';
+  from './pages/MyQuestions/MyQuestions';
 
 import PostQuestion
-  from './pages/Postquestion/PostQuestion';
+  from './pages/PostQuestion/PostQuestion';
 
 import QuestionDetail
-  from './pages/Questiondetail/QuestionDetail';
+  from './pages/QuestionDetail/QuestionDetail';
 
 import RagDocuments
   from './pages/RagDocuments/RagDocuments';
@@ -64,7 +64,7 @@ import Roles from './pages/roles/Roles';
 import Reports from './pages/Reports/Reports';
 
 import ProfileSettings
-  from './pages/Profile-settings/ProfileSettings';
+  from './pages/ProfileSettings/ProfileSettings';
 
 /* ==========================================
    APPLICATION
