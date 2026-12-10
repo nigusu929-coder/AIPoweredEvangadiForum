@@ -42,13 +42,13 @@ import Auth from './pages/Auth/Auth';
 import Dashboard from './pages/Dashboard/Dashboard';
 
 import MyQuestions
-  from './pages/My-questions/MyQuestions';
+  from './pages/Myquestions/MyQuestions';
 
 import PostQuestion
-  from './pages/Post-question/PostQuestion';
+  from './pages/Postquestion/PostQuestion';
 
 import QuestionDetail
-  from './pages/Question-detail/QuestionDetail';
+  from './pages/Questiondetail/QuestionDetail';
 
 import RagDocuments
   from './pages/RagDocuments/RagDocuments';
