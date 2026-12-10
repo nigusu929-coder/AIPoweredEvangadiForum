@@ -51,7 +51,7 @@ import QuestionDetail
   from './pages/Question-detail/QuestionDetail';
 
 import RagDocuments
-  from './pages/Rag-documents/RagDocuments';
+  from './pages/RagDocuments/RagDocuments';
 
 /* ==========================================
    MANAGEMENT PAGES
