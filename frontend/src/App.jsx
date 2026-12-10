@@ -64,7 +64,7 @@ import Roles from './pages/roles/Roles';
 import Reports from './pages/Reports/Reports';
 
 import ProfileSettings
-  from './pages/ProfileSettings/ProfileSettings';
+  from './pages/Profile-settings/ProfileSettings';
 
 /* ==========================================
    APPLICATION
