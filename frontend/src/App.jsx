@@ -15,7 +15,7 @@ import PostQuestion from "./pages/PostQuestion/PostQuestion";
 import QuestionDetail from "./pages/QuestionDetail/QuestionDetail";
 import MyQuestions from "./pages/MyQuestions/MyQuestions";
 import RagDocuments from "./pages/RagDocuments/RagDocuments";
-import Bookmarks from "./pages/Bookmarks/Bookmark";
+import Bookmarks from "./pages/bookmarks/Bookmark";
 import AIAssistant from "./pages/AI-Assistant/AI-Assistant";
 import ProfileSettings from "./pages/ProfileSettings/ProfileSettings";
 import Reports from "./pages/Reports/Reports";
